@@ -1,0 +1,288 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Contact</title>
+<link href="Style.css" rel="stylesheet" type="text/css">
+ <script type="text/javascript" src="JavaScript.js"></script>
+</head>
+
+<body>
+
+<header>
+
+
+
+<h1>Contact Diego RC</h1>
+
+
+
+<nav aria-label="Main navigation">
+
+
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="Untitled-2.html">About</a></li>
+
+<li><a href="Untitled-3.html" id="openContact">Contact</a></li>
+
+</ul>
+
+
+
+</nav>
+
+
+
+</header>
+
+
+
+<main>
+
+
+
+<section>
+
+
+
+<h2>Contact Form</h2>
+
+
+
+<form action="#" method="post">
+
+
+
+<fieldset>
+
+
+
+<legend>Your Information</legend>
+
+
+
+<p>
+
+<label for="name">Name:</label>
+
+<input type="text" id="name" name="name" required placeholder="Your name">
+
+</p>
+
+
+
+<p>
+
+<label for="email">Email:</label>
+
+<input type="email" id="email" name="email" required placeholder="Your email">
+
+</p>
+
+
+
+<p>
+
+<label for="website">Website or Social Media:</label>
+
+<input type="url" id="website" name="website" placeholder="https://example.com">
+
+</p>
+
+
+
+</fieldset>
+
+
+
+<fieldset>
+
+
+
+<legend>Message Details</legend>
+
+
+
+<p>
+
+<label for="subject">Subject:</label>
+
+
+
+<select id="subject" name="subject" required>
+
+
+
+<option value="">Select one</option>
+
+<option value="booking">Booking Inquiry</option>
+
+<option value="media">Media Inquiry</option>
+
+<option value="fan">Fan Message</option>
+
+
+
+</select>
+
+
+
+</p>
+
+
+
+<p>
+
+
+
+<label for="message">Message:</label>
+
+
+
+<textarea id="message"
+
+name="message"
+
+rows="5"
+
+cols="30"
+
+required
+
+placeholder="Write your message here"></textarea>
+
+
+
+</p>
+
+
+
+</fieldset>
+
+
+
+<p>
+
+<button type="submit">Send Message</button>
+
+</p>
+
+
+
+</form>
+
+
+
+</section>
+
+
+
+<section>
+
+
+
+<h2>Other Contact Methods</h2>
+
+
+
+<ul>
+
+
+
+<li>
+
+Email:
+
+<a href="mailto:contact@diegorcmusica.com">
+
+contact@diegorcmusica.com
+
+</a>
+
+</li>
+
+
+
+<li>
+
+Instagram:
+
+<a href="https://www.instagram.com/diegorcmusica/" target="_blank">
+
+Visit our Instagram
+
+</a>
+
+</li>
+
+
+
+</ul>
+
+
+
+</section>
+
+
+
+</main>
+
+
+
+
+
+
+
+
+<footer>
+
+
+
+<p>&copy; 2026 Diego RC</p>
+
+
+
+<nav aria-label="Footer navigation">
+
+
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href=""Untitled-2.html"">About</a></li>
+
+</ul>
+
+
+
+</nav>
+
+
+
+</footer>
+	
+	<div id="contactModal" class="modal">
+  <div class="modal-content">
+    <span class="close" id="closeContact">&times;</span>
+
+    <h3>Contact</h3>
+
+    <form id="contactForm">
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+
+    <p id="success">Sent!</p>
+  </div>
+</div>
+	
+	
+</body>
+</html>
